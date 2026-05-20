@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Meth Sedtha — Journey Designer. Portfolio featuring football graphics, posters, and wishing designs." />
+  <title>Meth Sedtha | Journey Designer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,600;1,500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="cursor-glow" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <a href="#home" class="logo">MS<span class="logo-dot">.</span></a>
+    <button type="button" class="nav-toggle" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="main-nav">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#work">Work</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="hero-bg" aria-hidden="true">
+        <div class="hero-grid"></div>
+        <div class="hero-orb hero-orb--1"></div>
+        <div class="hero-orb hero-orb--2"></div>
+      </div>
+      <div class="hero-content">
+        <p class="hero-eyebrow">Journey Designer</p>
+        <h1 class="hero-title">
+          <span class="hero-line">Meth</span>
+          <span class="hero-line hero-line--accent">Sedtha</span>
+        </h1>
+        <p class="hero-tagline">
+          I craft visual journeys — from the pitch to the poster wall.
+          Football graphics, bold posters, and heartfelt wishing designs.
+        </p>
+        <div class="hero-actions">
+          <a href="#work" class="btn btn--primary">View my work</a>
+          <a href="#contact" class="btn btn--ghost">Get in touch</a>
+        </div>
+        <ul class="hero-stats">
+          <li><strong>3</strong> focus areas</li>
+          <li><strong>HTML · CSS · JS</strong> on the web</li>
+          <li><strong>Design</strong> with purpose</li>
+        </ul>
+      </div>
+      <div class="hero-visual">
+        <img class="hero-profile" src="profile.jpg" alt="Meth Sedtha" width="320" height="320" />
+      </div>
+    </section>
+
+    <section id="about" class="about section">
+      <div class="section-label">About</div>
+      <div class="about-grid">
+        <div class="about-photo-wrap">
+          <img class="about-photo" src="profile.jpg" alt="Meth Sedtha portrait" width="400" height="400" />
+        </div>
+        <div class="about-copy">
+          <h2 class="section-title">Designing paths people <em>feel</em></h2>
+          <div class="about-text">
+            <p>
+              Hi, I'm <strong>Meth Sedtha</strong> — a Journey Designer who maps how people
+              experience stories through visuals. Whether it's match-day energy on a football
+              graphic, a poster that stops someone in their tracks, or a wishing card that
+              carries real emotion, I connect layout, color, and motion into one clear path.
+            </p>
+            <p>
+              I build and prototype on the web with <strong>HTML</strong>, <strong>CSS</strong>,
+              and <strong>JavaScript</strong>, so ideas move from sketch to something you can
+              click, scroll, and share.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="work" class="work section">
+      <div class="section-label">Portfolio</div>
+      <h2 class="section-title">Selected work</h2>
+      <p class="section-intro">Explore designs across football, posters, and wishing — click any piece to view full size.</p>
+
+      <div class="filter-bar" role="tablist" aria-label="Filter projects">
+        <button type="button" class="filter-btn is-active" data-filter="all" role="tab" aria-selected="true">All</button>
+        <button type="button" class="filter-btn" data-filter="football" role="tab" aria-selected="false">Football</button>
+        <button type="button" class="filter-btn" data-filter="poster" role="tab" aria-selected="false">Poster</button>
+        <button type="button" class="filter-btn" data-filter="wishing" role="tab" aria-selected="false">Wishing</button>
+      </div>
+
+      <div class="work-grid" id="workGrid"></div>
+    </section>
+
+    <section id="skills" class="skills section">
+      <div class="section-label">Skills</div>
+      <h2 class="section-title">Tools & craft</h2>
+      <div class="skills-grid">
+        <div class="skill-card">
+          <h3>Design</h3>
+          <ul>
+            <li>Journey mapping</li>
+            <li>Layout & composition</li>
+            <li>Typography & color</li>
+            <li>Football · Poster · Wishing</li>
+          </ul>
+        </div>
+        <div class="skill-card skill-card--highlight">
+          <h3>Web</h3>
+          <ul>
+            <li><span class="tag">HTML</span></li>
+            <li><span class="tag">CSS</span></li>
+            <li><span class="tag">JavaScript</span></li>
+          </ul>
+        </div>
+        <div class="skill-card">
+          <h3>Deliverables</h3>
+          <ul>
+            <li>Social graphics</li>
+            <li>Print posters</li>
+            <li>Digital wishing cards</li>
+            <li>Interactive prototypes</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact section">
+      <div class="contact-inner">
+        <div class="section-label">Contact</div>
+        <h2 class="section-title">Let's design your next journey</h2>
+        <p class="section-intro">Open for football visuals, poster projects, and wishing designs.</p>
+        <form class="contact-form" id="contactForm">
+          <div class="form-row">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Your name" required />
+          </div>
+          <div class="form-row">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="you@example.com" required />
+          </div>
+          <div class="form-row">
+            <label for="project">Project type</label>
+            <select id="project" name="project">
+              <option value="football">Football</option>
+              <option value="poster">Poster</option>
+              <option value="wishing">Wishing</option>
+              <option value="other">Other</option>
+            </select>
+          </div>
+          <div class="form-row">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="4" placeholder="Tell me about your project..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn--primary btn--full">Send message</button>
+          <p class="form-note" id="formNote" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; <span id="year"></span> Meth Sedtha. Journey Designer.</p>
+    <p class="footer-stack">Built with HTML, CSS & JavaScript</p>
+  </footer>
+
+  <div class="lightbox" id="lightbox" hidden aria-hidden="true">
+    <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Close preview">&times;</button>
+    <img class="lightbox-img" id="lightboxImg" src="" alt="" />
+    <p class="lightbox-caption" id="lightboxCaption"></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
